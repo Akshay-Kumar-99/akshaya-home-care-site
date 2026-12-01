@@ -1,0 +1,13 @@
+{
+  "name": "Akshaya Home Care",
+  "short_name": "Akshaya",
+  "description": "Fridge and washing machine repair at your home in Thiruvanmiyur, Chennai.",
+  "start_url": "/",
+  "display": "browser",
+  "theme_color": "#ffffff",
+  "background_color": "#ffffff",
+  "icons": [
+    { "src": "/favicon.png", "sizes": "96x96", "type": "image/png" },
+    { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}

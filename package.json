@@ -1,0 +1,13 @@
+{
+  "name": "akshaya-home-solutions",
+  "private": true,
+  "description": "Landing page for Akshaya Home Care. Only the site/ folder is deployed; these packages are for local testing.",
+  "scripts": {
+    "serve": "node tests/serve.mjs",
+    "test": "node tests/check.mjs",
+    "deploy": "npx wrangler pages deploy site --project-name akshaya-home-solutions --branch main"
+  },
+  "devDependencies": {
+    "playwright": "1.65.1"
+  }
+}
